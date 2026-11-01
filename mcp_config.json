@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wpformation_public": {
+      "url": "https://wpformation.com/api/mcp/"
+    }
+  }
+}

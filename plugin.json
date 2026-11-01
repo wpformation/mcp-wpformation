@@ -1,0 +1,26 @@
+{
+  "name": "wpformation",
+  "displayName": "WPFormation",
+  "description": "French WordPress tutorials and read-only tools to search content, check plugins and domains, detect WordPress, and assess AI readiness.",
+  "version": "0.5.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Fabrice Ducarme, WPFormation",
+    "url": "https://wpformation.com"
+  },
+  "homepage": "https://wpformation.com/mcp-wpformation/",
+  "license": "MIT",
+  "repository": "https://github.com/wpformation/mcp-wpformation",
+  "keywords": [
+    "wordpress",
+    "french",
+    "security",
+    "domains",
+    "ai-readiness"
+  ],
+  "suggestedPrompts": [
+    "Is the Contact Form 7 plugin safe? Compare it with WPForms.",
+    "Which theme and plugins does example.fr use?",
+    "Read the WPFormation guide section about backups to secure WordPress."
+  ]
+}
