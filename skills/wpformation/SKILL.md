@@ -10,6 +10,8 @@ Use this skill for factual WordPress questions. Query in French when possible, b
 Choose the tool that matches the request:
 
 - `search_articles`: find a relevant article, page, plugin card, theme card, tool, or matching section.
+- `consulter_crash_tests`: retrieve published evidence, distinguish a branded verdict from an editorial observation and cite the source and its limits.
+- `consulter_prestations`: look up published offers, prices and sources when the user asks about WPFormation services.
 - `get_article`: read a known article by slug or URL, then use `section` or an anchor for a specific part of a long guide.
 - `verifier_securite_plugin`: score one wordpress.org plugin's trustworthiness out of 100 (grade A to F), with known vulnerabilities and a verdict.
 - `comparer_plugins`: compare two to four wordpress.org plugins against the same criteria.

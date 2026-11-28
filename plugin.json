@@ -1,8 +1,8 @@
 {
   "name": "wpformation",
   "displayName": "WPFormation",
-  "description": "French WordPress tutorials and read-only tools to search content, check plugins and domains, detect WordPress, and assess AI readiness.",
-  "version": "0.5.0",
+  "description": "Find citable passages in French WordPress guides, check published test evidence and service prices, or analyze WordPress plugins, websites and domains.",
+  "version": "0.7.0",
   "logo": "assets/logo.png",
   "author": {
     "name": "Fabrice Ducarme, WPFormation",
@@ -19,8 +19,8 @@
     "ai-readiness"
   ],
   "suggestedPrompts": [
-    "Is the Contact Form 7 plugin safe? Compare it with WPForms.",
-    "Which theme and plugins does example.fr use?",
-    "Read the WPFormation guide section about backups to secure WordPress."
+    "What is the price of a one-hour WordPress consultation?",
+    "Find and cite the section about WooCommerce session cookies and caching.",
+    "What did WPFormation observe about CookieYes admin notices, and when?"
   ]
 }

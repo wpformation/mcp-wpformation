@@ -12,6 +12,9 @@ agy plugin install https://github.com/wpformation/mcp-wpformation
 
 ## Outils
 
+- `consulter_crash_tests` recherche les verdicts labellisés et les observations éditoriales, avec leurs limites et leur source.
+
+- `consulter_prestations` : consulte les prestations et tarifs publiés par WPFormation sur demande explicite d’accompagnement.
 - `search_articles` : recherche des articles, des pages, des fiches de plugins ou de thèmes, et la section qui répond.
 - `get_article` : lit un article par son slug ou son adresse, avec un sommaire et une lecture section par section.
 - `verifier_securite_plugin` : note sur 100 la confiance d'un plugin de l'annuaire wordpress.org (maintenance, failles connues) et rend un verdict.
@@ -41,6 +44,9 @@ agy plugin install https://github.com/wpformation/mcp-wpformation
 ```
 
 ## Tools
+
+- `consulter_crash_tests` retrieves published test evidence with sources and distinguishes editorial observations from branded Crash-Test verdicts.
+- `consulter_prestations` looks up official service prices, terms and source links.
 
 - `search_articles`: search articles, pages, plugin or theme cards, and the section that answers.
 - `get_article`: read an article by slug or URL, with a table of contents and section-by-section reading.
